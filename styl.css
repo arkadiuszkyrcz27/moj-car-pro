@@ -1,0 +1,15 @@
+:root{--granat:#16324F;--akcent:#1F6FEB;--tekst:#1E2733;--szary:#5B6675;--tlo:#F5F7FA;--karta:#FFFFFF;--linia:#E1E6EE}
+@media (prefers-color-scheme:dark){:root{--granat:#9CC3F5;--akcent:#6EA8FE;--tekst:#E6EAF0;--szary:#A4AEBC;--tlo:#0F1722;--karta:#172231;--linia:#26344A}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;background:var(--tlo);color:var(--tekst);line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:40px 20px 56px}
+header{margin-bottom:28px}
+h1{color:var(--granat);font-size:2rem;margin:0 0 6px}
+h2{color:var(--granat);font-size:1.2rem;margin:28px 0 8px}
+p,li{font-size:1rem}
+.podtytul{color:var(--szary);margin:0}
+.karta{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:20px 24px;margin:18px 0}
+a{color:var(--akcent)}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px}
+footer{color:var(--szary);font-size:.9rem;border-top:1px solid var(--linia);margin-top:36px;padding-top:16px}
+.en{color:var(--szary)}
